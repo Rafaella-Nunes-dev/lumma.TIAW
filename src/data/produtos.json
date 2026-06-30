@@ -1,0 +1,58 @@
+{
+  "produtos": [
+    {
+      "id": "flor-de-cerejeira",
+      "nome": "Flor de Cerejeira",
+      "descricao": "Leveza, renovação e tranquilidade, simbolizando a beleza efêmera da vida.",
+      "preco": 36.99,
+      "ml": "200",
+      "imagem": "imagens/flor-cerejeira.jpg",
+      "categoria": "Floral"
+    },
+    {
+      "id": "flor-de-laranjeira",
+      "nome": "Flor de Laranjeira",
+      "descricao": "Alegria, frescor, tranquilidade e prosperidade, ao mesmo tempo que alivia o estresse e a ansiedade.",
+      "preco": 36.99,
+      "ml": "200",
+      "imagem": "imagens/flor-laranjeira.jpg",
+      "categoria": "Floral"
+    },
+    {
+      "id": "maca-verde",
+      "nome": "Maçã Verde",
+      "descricao": "Frescor, vitalidade e energia, despertando o ânimo e clareando a mente.",
+      "preco": 36.99,
+      "ml": "200",
+      "imagem": "imagens/maca-verde.jpg",
+      "categoria": "Frutal"
+    },
+    {
+      "id": "baunilha",
+      "nome": "Baunilha",
+      "descricao": "Calma, conforto, relaxamento e bem-estar.",
+      "preco": 36.99,
+      "ml": "200",
+      "imagem": "imagens/baunilha.jpg",
+      "categoria": "Amadeirado"
+    },
+    {
+      "id": "lavanda",
+      "nome": "Lavanda",
+      "descricao": "Calma, relaxamento e serenidade, sendo associado à redução do estresse e da ansiedade.",
+      "preco": 36.99,
+      "ml": "200",
+      "imagem": "imagens/lavanda.jpg",
+      "categoria": "Herbal"
+    },
+    {
+      "id": "limao-siciliano",
+      "nome": "Limão Siciliano",
+      "descricao": "Energia, frescor e bem-estar, ajudando a promover a concentração, clareza mental e otimismo.",
+      "preco": 36.99,
+      "ml": "200",
+      "imagem": "imagens/limao-siciliano.jpg",
+      "categoria": "Cítrico"
+    }
+  ]
+}

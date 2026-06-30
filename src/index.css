@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sacramento&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cera: #fff7e6;
+  --color-cera-100: #ffeec2;
+  --color-noite: #122f51;
+  --color-musgo: #114d4d;
+  --color-salvia: #6e9987;
+  --color-vinho: #4f2958;
+  --color-vinho-light: #6b3a73;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-script: "Sacramento", cursive;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-cera);
+  color: var(--color-noite);
+}
+
+/* Foco de teclado visível em toda a aplicação */
+:focus-visible {
+  outline: 2px solid var(--color-vinho);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Selo de cera — elemento de assinatura usado em badges e molduras */
+.selo-cera {
+  position: relative;
+  border-radius: 50%;
+}
+
+.selo-cera::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1.5px dashed currentColor;
+  opacity: 0.35;
+}
+
+::selection {
+  background-color: var(--color-vinho);
+  color: var(--color-cera-100);
+}
